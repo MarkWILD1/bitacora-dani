@@ -7,6 +7,28 @@
  */
 window.BITACORA_CHANGELOG = [
   {
+    at: "2026-12-03T23:31:00-03:00",
+    module: { es: "Caja", pt: "Caixa" },
+    moduleHref: "propuestas/caja.html",
+    title: {
+      es: "Al cerrar la caja el operador puede volver a abrirla de inmediato",
+      pt: "Ao fechar o caixa o operador pode reabri-lo de imediato",
+    },
+    status: "done",
+    details: {
+      es: [
+        "La única traba para abrir una caja es que siga abierta; apenas se cierra, queda libre para abrir de nuevo en el momento",
+        "El cierre libera al operador en el servidor, dentro del mismo cierre: ya no depende de que la pantalla complete la salida",
+        "Antes, si la salida no llegaba a completarse, el operador quedaba bloqueado y no podía volver a ingresar",
+      ],
+      pt: [
+        "A única trava para abrir um caixa é ele continuar aberto; assim que fecha, fica livre para abrir de novo na hora",
+        "O fechamento libera o operador no servidor, dentro do próprio fechamento: não depende mais de a tela concluir a saída",
+        "Antes, se a saída não chegava a se concluir, o operador ficava bloqueado e não conseguia entrar de novo",
+      ],
+    },
+  },
+  {
     at: "2026-11-25T17:30:00-03:00",
     module: { es: "KDS", pt: "KDS" },
     moduleHref: "propuestas/kitchen.html",
