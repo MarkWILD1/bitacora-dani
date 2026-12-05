@@ -7,26 +7,26 @@
  */
 window.BITACORA_CHANGELOG = [
   {
-    at: "2026-12-04T23:50:00-03:00",
+    at: "2026-12-05T00:10:00-03:00",
     module: { es: "SuperAdmin", pt: "SuperAdmin" },
     moduleHref: "propuestas/superadmin.html",
     title: {
       es: "Ficha técnica estilo Dalca con cuatro pestañas",
       pt: "Ficha técnica estilo Dalca com quatro abas",
     },
-    status: "progress",
+    status: "done",
     details: {
       es: [
         "En SuperAdmin la ficha del producto tiene pestañas: ficha, variaciones, modo de preparo e información nutricional",
         "La grilla muestra cantidad teórica, pérdida, total, si se puede retirar y auto; el costo de la ficha suma solo la base",
         "Las variaciones (cobertura, turbine, etc.) se arman por grupo con máximo de elecciones y se conectan al POS",
-        "En el PDV, los extras respetan el máximo de elecciones del grupo; falta publicar rama feat/ficha-tecnica-dalca",
+        "En el PDV, los extras respetan el máximo de elecciones del grupo; publicado en main (bbb46c3)",
       ],
       pt: [
         "No SuperAdmin a ficha do produto tem abas: ficha, variações, modo de preparo e informações nutricionais",
         "A grade mostra quantidade teórica, perda, total, se pode retirar e auto; o custo da ficha soma só a base",
         "As variações (cobertura, turbine, etc.) se montam por grupo com máximo de escolhas e ligam ao POS",
-        "No PDV, os extras respeitam o máximo de escolhas do grupo; falta publicar a branch feat/ficha-tecnica-dalca",
+        "No PDV, os extras respeitam o máximo de escolhas do grupo; publicado em main (bbb46c3)",
       ],
     },
   },
