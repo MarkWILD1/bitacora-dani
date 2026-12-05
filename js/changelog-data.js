@@ -7,6 +7,30 @@
  */
 window.BITACORA_CHANGELOG = [
   {
+    at: "2026-12-05T00:30:00-03:00",
+    module: { es: "PDV", pt: "PDV" },
+    moduleHref: "propuestas/pdv.html",
+    title: {
+      es: "Combos por etapas estilo Dalca (admin + PDV)",
+      pt: "Combos por etapas estilo Dalca (admin + PDV)",
+    },
+    status: "done",
+    details: {
+      es: [
+        "SuperAdmin: tipo COMBO POR ETAPAS o VENTA CONJUNTA; cada etapa con nombre, máximo de elecciones, ítems permitidos y valor de venta",
+        "El total del combo por etapas es la suma de los valores mínimos de cada etapa (como en Dalca)",
+        "En el PDV el combo se arma etapa por etapa; el precio de cada línea es el valor de venta de la etapa; luego sigue el flujo del hot dog",
+        "Los combos legacy (sin etapas / venta conjunta) siguen funcionando igual",
+      ],
+      pt: [
+        "SuperAdmin: tipo COMBO POR ETAPAS ou VENDA CONJUNTA; cada etapa com nome, máximo de escolhas, itens permitidos e valor de venda",
+        "O total do combo por etapas é a soma dos valores mínimos de cada etapa (como no Dalca)",
+        "No PDV o combo se monta etapa por etapa; o preço de cada linha é o valor de venda da etapa; depois segue o fluxo do hot dog",
+        "Os combos legacy (sem etapas / venda conjunta) continuam funcionando igual",
+      ],
+    },
+  },
+  {
     at: "2026-12-05T00:10:00-03:00",
     module: { es: "SuperAdmin", pt: "SuperAdmin" },
     moduleHref: "propuestas/superadmin.html",
